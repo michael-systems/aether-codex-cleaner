@@ -1,0 +1,11 @@
+auth.json
+archive.once.json
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.local
+Thumbs.db
+.DS_Store
+node_modules/

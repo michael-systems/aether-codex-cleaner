@@ -1,0 +1,4 @@
+* text=auto eol=lf
+/aether-codex-cleaner/** -text
+*.zip binary
+*.webp binary
